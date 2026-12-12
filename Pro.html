@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify - Web Player: Music for everyone</title>
+    <link rel="stylesheet" href="pro.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="icon" href="./logo.png">
+    <script src="Script.js" defer></script>
+</head>
+<body>
+    <div class="main">
+        <div class="sidebar">
+            <div class="nav">
+                <div class="nav-option" style="opacity: 1;">
+                    <i class="fa-solid fa-house"></i>
+                    <a href="#">Home</a>
+                </div>
+                <div class="nav-option">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <a href="#">Search</a>
+                </div>
+            </div>
+
+            <div class="library">
+                <div class="options">
+                    <div class="lib-option nav-option">
+                        <img src="./library_icon.png" alt="Library">
+                        <a href="#">Your Library</a>
+                    </div>
+                    <div class="icons">
+                        <i class="fa-solid fa-plus"></i>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </div>
+                </div>
+
+                <div class="lib-boxes"></div>
+
+                <div class="box">
+                    <p class="box-p1">Create your first playlist</p>
+                    <p class="box-p2">It's easy, we'll help you</p>
+                    <button class="badge">Create playlist</button>
+                </div>
+
+                <div class="box">
+                    <p class="box-p1">Let's find some podcast to follow</p>
+                    <p class="box-p2">We'll keep you updated on new episodes</p>
+                    <button class="badge">Browse podcasts</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="main-content">
+            <div class="sticky-nav">
+                <div class="nav-icons">
+                    <img src="./backward_icon.png" alt="Back">
+                    <img src="./forward_icon.png" alt="Forward" class="hide">
+                </div>
+
+                <div class="sticky-nav-options">
+                    <button class="badge nav-item hide">Explore Premium</button>
+                    <button class="badge nav-item dark-badge">
+                        <i class="fa-regular fa-circle-down" style="margin-right: 5px;"></i>
+                        Install App
+                    </button>
+                    <i class="fa-regular fa-user nav-item"></i>
+                </div>
+            </div>
+
+            <h2>Recently Played</h2>
+            <div class="cards-container">
+                <div class="card" data-song="Daylight" data-artist="David Kushner">
+                    <img src="./card1img.jpeg" class="card-img" alt="Daylight">
+                    <p class="card-title">Daylight</p>
+                    <p class="card-info">David Kushner</p>
+                </div>
+            </div>
+
+            <h2>Trending now near you</h2>
+            <div class="cards-container">
+                <div class="card" data-song="Top 50 Global" data-artist="Global Hits">
+                    <img src="./card2img.jpeg" class="card-img" alt="Top 50 Global">
+                    <p class="card-title">Top 50 - Global</p>
+                    <p class="card-info">Your daily updates of the most played songs.</p>
+                </div>
+
+                <div class="card" data-song="Today's Hits" data-artist="Popular Artists">
+                    <img src="./card3img.jpeg" class="card-img" alt="Today's Hits">
+                    <p class="card-title">Today's Hits</p>
+                    <p class="card-info">Popular songs you may like.</p>
+                </div>
+
+                <div class="card" data-song="Chill Mix" data-artist="Spotify">
+                    <img src="./card4img.jpeg" class="card-img" alt="Chill Mix">
+                    <p class="card-title">Chill Mix</p>
+                    <p class="card-info">Relax and enjoy your favourite music.</p>
+                </div>
+
+                <div class="card" data-song="Daily Mix" data-artist="Spotify">
+                    <img src="./card5img.jpeg" class="card-img" alt="Daily Mix">
+                    <p class="card-title">Daily Mix</p>
+                    <p class="card-info">A mix of songs picked for you.</p>
+                </div>
+
+                <div class="card" data-song="Featured Songs" data-artist="Spotify">
+                    <img src="./card4img.jpeg" class="card-img" alt="Featured Songs">
+                    <p class="card-title">Featured Songs</p>
+                    <p class="card-info">Discover music selected for you.</p>
+                </div>
+            </div>
+
+            <h2>Featured Charts</h2>
+            <div class="cards-container">
+                <div class="card" data-song="Top 50 India" data-artist="India Hits">
+                    <img src="./card5img.jpeg" class="card-img" alt="Top 50 India">
+                    <p class="card-title">Top 50 India</p>
+                    <p class="card-info">The most played songs in India.</p>
+                </div>
+
+                <div class="card" data-song="Top Songs" data-artist="Spotify">
+                    <img src="./card4img.jpeg" class="card-img" alt="Top Songs">
+                    <p class="card-title">Top Songs</p>
+                    <p class="card-info">Popular songs from around the world.</p>
+                </div>
+
+                <div class="card" data-song="New Releases" data-artist="Spotify">
+                    <img src="./card1img.jpeg" class="card-img" alt="New Releases">
+                    <p class="card-title">New Releases</p>
+                    <p class="card-info">Discover the latest music.</p>
+                </div>
+            </div>
+
+            <div class="footer">
+                <div class="line"></div>
+            </div>
+        </div>
+
+        <div class="music-player">
+            <div class="album">
+                <img src="album_picture.jpeg" alt="Album" class="album-icon">
+
+                <div>
+                    <p class="p" id="song-title">Daylight</p>
+                    <p id="song-artist">David Kushner</p>
+                </div>
+
+                <div class="name">
+                    <img src="album_icon1.png" alt="Save song" class="album-icon">
+                    <img src="album_icon2.png" alt="More options" class="album-icon">
+                </div>
+            </div>
+
+            <div class="player">
+                <div class="player-controls">
+                    <img src="player_icon1.png" alt="Shuffle" class="player-control-icon" id="shuffle-btn">
+                    <img src="player_icon2.png" alt="Previous" class="player-control-icon" id="previous-btn">
+                    <img src="player_icon3.png" alt="Play" class="player-control-icon" id="play-btn" style="opacity: 1; height: 2rem;">
+                    <img src="player_icon4.png" alt="Next" class="player-control-icon" id="next-btn">
+                    <img src="player_icon5.png" alt="Repeat" class="player-control-icon" id="repeat-btn">
+                </div>
+
+                <div class="playback-bar">
+                    <span class="curr-time" id="current-time">00:00</span>
+                    <input type="range" min="0" max="213" value="0" class="progress-bar" id="progress-bar" step="1">
+                    <span class="curr-time" id="duration">03:33</span>
+                </div>
+            </div>
+
+            <div class="controls">
+                <img src="controls_icon1.png" alt="Lyrics" class="c_n">
+                <img src="controld_icon2.png" alt="Queue" class="c_n">
+                <img src="controls_icon3.png" alt="Connect to device" class="control-icon">
+                <img src="controls_icon4.png" alt="Volume" class="control-icon">
+                <img src="controls_icon5.png" alt="Full screen" class="c_n">
+                <div class="n">
+                    <input type="range" min="0" max="100" value="50" class="c_n" id="volume-control" step="1">
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
