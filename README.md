@@ -23,7 +23,7 @@ A Spotify-inspired music player interface developed using HTML, CSS, and JavaScr
 
 ## Project Structure
 
-- `index.html` – Main webpage structure
+- `pro.html` – Main webpage structure
 - `pro.css` – Styling and layout
 - `script.js` – Interactive functionality
 - `images/` – Project images and icons
